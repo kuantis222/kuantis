@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KUANTİS | Bilişsel Araştırma</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0b1020;
+  color: #edf0fa;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 24px 8%;
+  border-bottom: 1px solid #29334d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: #a5b4fc;
+}
+
+header span {
+  color: #aab4ca;
+  font-size: 13px;
+}
+
+main {
+  max-width: 1050px;
+  margin: 75px auto;
+  padding: 20px;
+}
+
+.tag {
+  color: #a5b4fc;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+h1 {
+  font-size: 43px;
+  margin: 22px 0;
+  line-height: 1.2;
+}
+
+.intro {
+  color: #aab4ca;
+  line-height: 1.8;
+  max-width: 700px;
+}
+
+button {
+  background: #818cf8;
+  color: #10152b;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 22px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 25px;
+}
+
+button:hover {
+  background: #a5b4fc;
+}
+
+.section-title {
+  margin-top: 75px;
+  margin-bottom: 25px;
+  font-size: 24px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: #151e33;
+  border: 1px solid #293957;
+  border-radius: 14px;
+  padding: 25px;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #818cf8;
+}
+
+.card h3 {
+  color: #a5b4fc;
+  margin-bottom: 13px;
+}
+
+.card p {
+  color: #aab4ca;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+#detail {
+  display: none;
+  margin-top: 25px;
+  padding: 25px;
+  background: #151e33;
+  border: 1px solid #293957;
+  border-radius: 12px;
+  line-height: 1.8;
+}
+
+footer {
+  text-align: center;
+  padding: 35px;
+  color: #68758e;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">KUANTİS</div>
+  <span>Bilişsel Araştırma Sistemi</span>
+</header>
+
+<main>
+
+  <div class="tag">KUANTUM BİLİŞSEL ARAŞTIRMA</div>
+
+  <h1>İnsan zihninin karar mekanizmalarını keşfet.</h1>
+
+  <p class="intro">
+    KUANTİS, insan kararlarını ve belirsizlik altındaki
+    bilişsel süreçleri klasik ve kuantum olasılık
+    modelleri üzerinden incelemek amacıyla geliştirilen
+    yapay zekâ destekli bir araştırma projesidir.
+  </p>
+
+  <button onclick="document.getElementById('research').scrollIntoView({behavior:'smooth'})">
+    Araştırmayı keşfet
+  </button>
+
+  <h2 class="section-title" id="research">Araştırma Alanları</h2>
+
+  <section class="cards">
+
+    <div class="card">
+      <h3>01 / Bilişsel Bilim</h3>
+      <p>
+        İnsan düşüncesi, algı, bellek ve karar verme
+        süreçlerinin incelenmesi.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>02 / Klasik Olasılık</h3>
+      <p>
+        İnsan kararlarının klasik olasılık
+        yaklaşımlarıyla matematiksel modellenmesi.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>03 / Kuantum Olasılık</h3>
+      <p>
+        Bilişsel olayların kuantum olasılık
+        formalizmiyle incelenmesi.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>04 / Model Karşılaştırma</h3>
+      <p>
+        Klasik ve kuantum modellerinin
+        matematiksel sonuçlarının karşılaştırılması.
+      </p>
+    </div>
+
+  </section>
+
+  <button onclick="showInfo()">
+    Proje hakkında daha fazla bilgi
+  </button>
+
+  <div id="detail">
+    <h3>KUANTİS Araştırma Hedefi</h3>
+    <p>
+      Projenin temel hedefi, insan karar verme
+      davranışlarını açıklamakta klasik ve kuantum
+      olasılık modellerinin başarısını bilimsel
+      veriler üzerinden karşılaştırmaktır.
+    </p>
+  </div>
+
+</main>
+
+<footer>
+  KUANTİS · Araştırma ve Geliştirme Projesi · 2026
+</footer>
+
+<script>
+function showInfo() {
+  const detail = document.getElementById("detail");
+
+  if (detail.style.display === "block") {
+    detail.style.display = "none";
+  } else {
+    detail.style.display = "block";
+  }
+}
+</script>
+
+</body>
+</html>
